@@ -1,5 +1,5 @@
 ========================================================
-        SALES FORECASTING CAPSTONE PROJECT
+        SALES FORECASTING PROJECT
 ========================================================
 
 Project Title:
